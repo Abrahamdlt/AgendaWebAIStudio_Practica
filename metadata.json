@@ -1,0 +1,6 @@
+{
+  "name": "AgendaWeb",
+  "description": "Agenda personal de eventos en el navegador con almacenamiento local en localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
